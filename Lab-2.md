@@ -61,7 +61,7 @@
 
  4. Right click the new GPO and select "edit".
 
- 5. Navigate to Computer Configuration/Polices/Windows Settings/Security Settings/Account Policies/Password Policy.
+ 5. Navigate to `Computer Configuration\Polices\Windows Settings\Security Settings\Account Policies\Password Policy`.
 
  6. Edit the password properties to the desired settings.
 
