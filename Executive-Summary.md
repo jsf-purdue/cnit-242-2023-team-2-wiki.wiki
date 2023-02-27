@@ -1,0 +1,1 @@
+Procedures to setup a system of three servers. Initial stage includes operating system installation, setup, active directory, and domain forest configurations. Initial stage includes operating system installation, setup, active directory, and domain forest configurations. This lab is intended to setup the Windows administration for use in further labs. 
