@@ -99,6 +99,8 @@
 
 ## Roaming Profiles 
 
+![1 roaming-show-computers](https://user-images.githubusercontent.com/57282127/221594172-bd809fa9-162b-4e1f-9933-bd2694214d08.png)
+
  1. To get started, create a user group for each main group of users in the "Active Directory users and computers." 
 
  2. To configure roaming profiles on the domain, create a new share and select the "quick profile." 
