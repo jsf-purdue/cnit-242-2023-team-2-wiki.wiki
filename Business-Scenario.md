@@ -1,0 +1,11 @@
+This project was started for a company to help with creating a system that has different functionalities for the employees. The system administrators created the different methods and requirements to help make the system be something the company can use in the future. This project has different features with GPO, active directory, and making sure everything is correct for the company and the users.
+
+The project that was made for this company is to help with modifying active directory along with other features and making sure the users were created and in the right groups. The group policy configuration also helps the company modify and edit users into the system smoothly and without issue. This project helps with making sure that all these processes are made correctly and is easy to understand and implement.
+
+The equipment and configuration that we had to work with was two server computers and one workstation computer. We also had two monitors and two sets of keyboards and mice. The current configuration that we have set up is a monitor that runs the main server and then a second monitor that runs the second server and workstation computer. The following is a diagram of the setup that was provided to us to create and finish this project.
+
+![](https://raw.githubusercontent.com/jsf-purdue/cnit-242-2023-team-2-wiki/main/diagram.png)
+
+The software that was used to create the different things in the system was Server Manager, which is provided through the Windows server 2019 operating system. We also downloaded and used the VMware Workstation Player for the virtual Windows 10 machines. This is helpful for confirming that the things that were configured are working correctly. The different machines are used for different things in the domain. The first server was used as the forest domain machine and the other two computers are child domains for the forest domain.
+
+The IP addresses are different for all the machines, but they are similar and close to one another to make it easier to remember which one is which. The naming conventions that were used was GXXSRVYY where XX is the group number and the YY is the number associated with the computer.
